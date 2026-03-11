@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Assistente de Voz</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Assistente de Voz</h1>
+
+    <button id="recordBtn">🎤 Iniciar gravação</button>
+
+    <div class="recording-indicator" id="recordingIndicator">
+      <div class="pulse"></div>
+      <span>Gravando...</span>
+    </div>
+
+    <div class="box">
+      <h3>Status</h3>
+      <p id="status">Aguardando...</p>
+    </div>
+
+    <div class="box">
+      <h3>Transcrição</h3>
+      <p id="transcription"></p>
+    </div>
+
+    <div class="box">
+      <h3>Resposta</h3>
+      <p id="responseText"></p>
+      <audio id="player" controls></audio>
+    </div>
+
+    <div class="box">
+      <h3>Histórico de Conversa</h3>
+      <div id="history" class="history-list">
+        <p class="empty-history">Nenhuma conversa ainda.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

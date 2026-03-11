@@ -1,0 +1,5 @@
+flask
+gTTS
+openai-whisper
+python-dotenv
+ollama
